@@ -1,0 +1,7 @@
+Origen: extraido de ParEval (repo clonado localmente).
+problem_name: 55_transform_relu
+problem_type: transform
+parallelism_model: omp
+prompt_source: prompts/generation-prompts.json
+baseline_source: ParEval/drivers/cpp/benchmarks/transform/55_transform_relu/baseline.hpp
+cpu_driver_source: ParEval/drivers/cpp/benchmarks/transform/55_transform_relu/cpu.cc

@@ -1,0 +1,7 @@
+Origen: extraido de ParEval (repo clonado localmente).
+problem_name: 25_reduce_xor
+problem_type: reduce
+parallelism_model: omp
+prompt_source: prompts/generation-prompts.json
+baseline_source: ParEval/drivers/cpp/benchmarks/reduce/25_reduce_xor/baseline.hpp
+cpu_driver_source: ParEval/drivers/cpp/benchmarks/reduce/25_reduce_xor/cpu.cc

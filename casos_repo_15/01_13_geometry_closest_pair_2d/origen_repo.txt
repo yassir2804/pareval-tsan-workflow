@@ -1,0 +1,7 @@
+Origen: extraido de ParEval (repo clonado localmente).
+problem_name: 13_geometry_closest_pair_2d
+problem_type: geometry
+parallelism_model: omp
+prompt_source: prompts/generation-prompts.json
+baseline_source: ParEval/drivers/cpp/benchmarks/geometry/13_geometry_closest_pair_2d/baseline.hpp
+cpu_driver_source: ParEval/drivers/cpp/benchmarks/geometry/13_geometry_closest_pair_2d/cpu.cc

@@ -1,0 +1,7 @@
+Origen: extraido de ParEval (repo clonado localmente).
+problem_name: 29_reduce_sum_of_min_of_pairs
+problem_type: reduce
+parallelism_model: omp
+prompt_source: prompts/generation-prompts.json
+baseline_source: ParEval/drivers/cpp/benchmarks/reduce/29_reduce_sum_of_min_of_pairs/baseline.hpp
+cpu_driver_source: ParEval/drivers/cpp/benchmarks/reduce/29_reduce_sum_of_min_of_pairs/cpu.cc

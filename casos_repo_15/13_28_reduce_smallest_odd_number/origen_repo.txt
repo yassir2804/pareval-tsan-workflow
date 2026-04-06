@@ -1,0 +1,7 @@
+Origen: extraido de ParEval (repo clonado localmente).
+problem_name: 28_reduce_smallest_odd_number
+problem_type: reduce
+parallelism_model: omp
+prompt_source: prompts/generation-prompts.json
+baseline_source: ParEval/drivers/cpp/benchmarks/reduce/28_reduce_smallest_odd_number/baseline.hpp
+cpu_driver_source: ParEval/drivers/cpp/benchmarks/reduce/28_reduce_smallest_odd_number/cpu.cc
